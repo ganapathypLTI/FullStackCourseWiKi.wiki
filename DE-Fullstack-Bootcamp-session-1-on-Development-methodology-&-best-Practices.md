@@ -1,7 +1,5 @@
 
-# Welcome to DE - Fullstack course - Bootcamp session 1 on Development methodology & best Practices
-While participants are joining the call, please fill the form available at https://forms.office.com/r/R8jGvd4WWs (Use LTI SSO to access the form)
-## PPT used in KickOff Sessions are available here
+# Welcome to DE - Fullstack course - Bootcamp session 1 on Development methodology & best Practices  
 ## Session outline
 ### 1. Course details:
 * Walkthrough of course outline from Degreed for Fullstack courses,
